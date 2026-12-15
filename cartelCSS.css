@@ -1,0 +1,62 @@
+
+img
+	{
+	width: 1100px;
+	height: 1555px;
+  border: 20px solid;color: whitesmoke;
+	}
+
+body{
+	background-image: url('imagenes/nubes.png');
+    background-size: cover;
+  background-position: center;
+}
+
+
+article {
+		overflow: hidden;
+}
+
+
+
+h2 {
+	color: brown;
+	font-size: 80px;
+	margin:40px;
+
+}
+
+h1 { 
+	color: red;
+	font-size: 100px; 
+	font-weight: bold;
+	border:20px solid blueviolet;
+	padding: 50px;
+}
+
+p {
+	color: blue;
+	font-size: 80px; 
+	font-weight: bold;
+	padding: 50px;
+}
+
+.galeria { 
+	display: grid; 
+	grid-template-columns: 1fr; 
+	gap: 16px; 
+}
+  
+@media (min-width: 1200px) { 
+	.galeria { 
+		grid-template-columns: repeat(2, 1fr); 
+	} 
+} 
+
+@media (min-width: 2500px) { 
+	.galeria { 
+	grid-template-columns: repeat(3, 1fr);
+	} 
+
+}
+
